@@ -26,7 +26,7 @@ let serverTimeOffset = 0;
 let playerAnswer = null;
 let isAdvancing = false;
 let selectedQuizFile = 'questions-foundations.json';
-let timerDuration = 30; // Default 30 seconds
+let timerDuration = 20; // Default 20 seconds
 let currentTimerStart = null; // Track current timer to prevent duplicates
 let activeTimerInterval = null; // Track single active timer interval
 
