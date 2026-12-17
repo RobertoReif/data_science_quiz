@@ -11,7 +11,7 @@
       "correct": 1
     },
     {
-      "question": "In linear algebra, what does a matrix with the same number of rows and columns called?",
+      "question": "In linear algebra, what is a matrix with the same number of rows and columns called?",
       "options": [
         "Rectangular matrix",
         "Square matrix",
@@ -71,12 +71,12 @@
       "correct": 2
     },
     {
-      "question": "What does API stand for?",
+      "question": "A correlation coefficient of −0.9 between two variables indicates:",
       "options": [
-        "Application Programming Interface",
-        "Advanced Programming Integration",
-        "Automated Process Implementation",
-        "Application Process Identifier"
+        "A strong negative relationship",
+        "A weak negative relationship",
+        "No relationship",
+        "A strong positive relationship"
       ],
       "correct": 0
     },
@@ -86,7 +86,7 @@
         "Median",
         "Mode",
         "Mean",
-        "Range"
+        "None"
       ],
       "correct": 2
     },
@@ -111,17 +111,17 @@
       "correct": 0
     },
     {
-      "question": "What type of chart is best for showing the distribution of a single continuous variable?",
+      "question": "Which chart is best for showing the relationship between two continuous variables, such as height and weight?",
       "options": [
-        "Bar chart",
         "Pie chart",
-        "Histogram",
-        "Line chart"
+        "Bar chart",
+        "Scatter plot",
+        "Histogram"
       ],
       "correct": 2
     },
     {
-      "question": "Which SQL command is used to combine rows from two or more tables based on a related column?",
+      "question": "Which SQL clause combines columns from two tables based on a related column?",
       "options": [
         "MERGE",
         "COMBINE",
@@ -131,22 +131,22 @@
       "correct": 2
     },
     {
-      "question": "In calculus, what is the integral of a constant c with respect to x?",
+      "question": "In calculus, what is the integral of a constant k with respect to x?",
       "options": [
-        "cx + C",
-        "c",
+        "kx + C",
+        "k",
         "0",
         "x + C"
       ],
       "correct": 0
     },
     {
-      "question": "What is a vector in linear algebra?",
+      "question": "What is the length (magnitude) of the vector [3, 4]?",
       "options": [
-        "An ordered list of numbers",
-        "A single number",
-        "A two-dimensional array",
-        "A function"
+        "5",
+        "7",
+        "12",
+        "25"
       ],
       "correct": 0
     },
@@ -161,12 +161,12 @@
       "correct": 0
     },
     {
-      "question": "What is the median of the dataset: 1, 3, 5, 7, 9?",
+      "question": "What is the median of the dataset: 1, 2, 3, 10, 50?",
       "options": [
-        "3",
-        "7",
-        "4",
-        "5"
+        "13.2",
+        "10",
+        "2.5",
+        "3"
       ],
       "correct": 3
     },

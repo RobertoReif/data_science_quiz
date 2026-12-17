@@ -135,6 +135,19 @@ function sanitizeHTML(str) {
     return temp.innerHTML;
 }
 
+// Render an answer button as a letter badge (A-D) followed by the option text
+function setAnswerButtonContent(btn, index, text) {
+    const letter = document.createElement('span');
+    letter.className = 'option-letter';
+    letter.textContent = 'ABCD'[index % 4];
+
+    const label = document.createElement('span');
+    label.className = 'option-text';
+    label.textContent = text;
+
+    btn.replaceChildren(letter, label);
+}
+
 // Input validation functions
 const Validators = {
     playerName: (name) => {
@@ -543,7 +556,7 @@ function displayQuestion() {
     // Update answer buttons
     const answerButtons = document.querySelectorAll('.answer-btn');
     answerButtons.forEach((btn, index) => {
-        btn.textContent = question.options[index];
+        setAnswerButtonContent(btn, index, question.options[index]);
         // Disable buttons if host is not playing
         btn.disabled = isHost && !hostIsPlaying;
         btn.classList.remove('selected', 'correct', 'incorrect');
@@ -810,7 +823,7 @@ async function showScoreScreen() {
 
     const scoreAnswerButtons = document.querySelectorAll('#scoreAnswerGrid .answer-btn');
     scoreAnswerButtons.forEach((btn, index) => {
-        btn.textContent = question.options[index];
+        setAnswerButtonContent(btn, index, question.options[index]);
         btn.className = 'answer-btn';
 
         // Highlight correct answer in green
